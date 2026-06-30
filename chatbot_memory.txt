@@ -1,0 +1,55 @@
+Hello|Hello! How can I help you?
+
+Hi|Hi! Nice to meet you.
+
+Hey|Hey there!
+
+What is your name?|I'm a simple chatbot.
+
+Who created you?|I was created using C programming.
+
+What is AI?|AI stands for Artificial Intelligence.
+
+What is the full form of AI?|Artificial Intelligence.
+
+What is machine learning?|Machine learning is a branch of AI that enables computers to learn from data.
+
+What is programming?|Programming is the process of writing instructions for computers.
+
+What is C?|C is a powerful general-purpose programming language.
+
+What is Python?|Python is a high-level programming language.
+
+Who developed C?|Dennis Ritchie developed C.
+
+What is Git?|Git is a version control system.
+
+What is GitHub?|GitHub is a platform for hosting Git repositories.
+
+What is a linked list?|A linked list is a linear data structure made of nodes.
+
+What is a data structure?|A data structure organizes and stores data efficiently.
+
+What is an algorithm?|An algorithm is a step-by-step procedure to solve a problem.
+
+What is the capital of India?|New Delhi.
+
+What is the capital of France?|Paris.
+
+Can sound travel in a vacuum?|No, sound needs a medium to travel.
+
+How many legs does a spider have?|Eight.
+
+What is the chemical symbol for water?|H2O.
+
+What is boiling point of water?|100 degrees Celsius.
+
+Is 7 a prime number?|Yes.
+
+What is 2 + 2?|4.
+
+Thank you|You're welcome!
+
+Bye|Goodbye! Have a great day.
+
+Goodbye|See you later!
